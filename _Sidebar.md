@@ -1,3 +1,3 @@
 General:
 
-* [Plugin permissions:](https://github.com/devblook/chatlab/wiki/Permissions)
+* [Plugin permissions](https://github.com/devblook/chatlab/wiki/Permissions)
