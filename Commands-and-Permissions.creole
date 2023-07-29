@@ -1,0 +1,16 @@
+**Commands:**
+
+| Command | Usage | Description | 
+| clab    |/clab help | Plugin command.|
+| msg     |/msg <player> <message>| Send a private message.|
+| reply   |/r <message> | Reply a private message.|
+| ignore  |/ignore <player/-list> | Ignore a player.|
+| unignore|/unignore <player> | Unignore a player.|
+
+**Permissions:**
+
+| Permission  | Description                                    |
+| clab.tags   | To use the MiniMessage tags in chat format.    |
+| clab.reload | To reload the plugin.                          |
+| clab.msg-toggle.bypass | To bypass the disabled private messages.|
+| clab.ignore-bypass | To bypass the ignore event.  |
