@@ -1,16 +1,22 @@
-**Commands:**
+## Commands
 
-| Command | Usage | Description | 
-| clab    |/clab help | Plugin command.|
-| msg     |/msg <player> <message>| Send a private message.|
-| reply   |/r <message> | Reply a private message.|
-| ignore  |/ignore <player/-list> | Ignore a player.|
-| unignore|/unignore <player> | Unignore a player.|
+| Commands    | Description                                                              |
+|-------------|--------------------------------------------------------------------------|
+| /clab       | Plugin command.                                                          |
+| /msg        | Send private messages to other player.                                   |
+| /reply      | Reply the messages.                                                      |
+| /ignore     | Ignore a player (use /ignore -list to check the list of ignored players) |
+| /socialspy  | Enable option to check private messages.                                 |
+| /toggle-msg | Toggle private messages.                                                 |
+| /unignore   | Unignore a player                                                        |
 
-**Permissions:**
+## Permissions
 
-| Permission  | Description                                    |
-| clab.tags   | To use the MiniMessage tags in chat format.    |
-| clab.reload | To reload the plugin.                          |
-| clab.msg-toggle.bypass | To bypass the disabled private messages.|
-| clab.ignore-bypass | To bypass the ignore event.  |
+| Permission             | Description                                         |
+|------------------------|-----------------------------------------------------|
+| clab.socialspy         | Use /socialspy command to watch private messages.   |
+| clab.msg-toggle-bypass | Bypass disabled private messages.                   |
+| clab.ignore-bypass     | Bypass players that ignore you.                     |
+| clab.check-update      | Check updates with /clab [check-update or re-check] |
+| clab.reload            | Reload the plugin.                                  |
+| clab.tags              | Use MiniMessage tags in chat-format.                |
